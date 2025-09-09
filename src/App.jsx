@@ -1,6 +1,3 @@
-import { useState } from 'react'
-import reactLogo from './assets/react.svg'
-import viteLogo from '/vite.svg'
 import './App.css'
 import { BrowserRouter, Route, Routes } from 'react-router-dom'
 import User from './user'
@@ -9,11 +6,6 @@ import Nav from './Nav'
 import About from './About'
 import Home from './Home'
 import Cse from './Cse'
-import Section1 from './Section1'
-import Section3 from './Section3'
-import PersonProvider from './UseCon'
-import Section2 from './Section2'
-import UseMem from './UseMem'
 import Civil from './Civil'
 import Electrical from './Electrical'
 import Communication from './Comminication'
@@ -25,10 +17,7 @@ import Human from './Human'
 import ContactUs from './ContactUs'
 import Practice from './Practice'
 import Child from './Child'
-import LoginForm from './LoginForm'
-import ErrorForm from './ErrorForm'
 import Ucallback1 from './Ucallback1'
-import StopWatch from './StopWatch'
 
 function App() {
   
@@ -37,7 +26,7 @@ function App() {
     
      <BrowserRouter>
   
-   <Section1/>
+  
      <Nav/>
       <Routes>
         <Route path='/' element={<Home/>}/>
