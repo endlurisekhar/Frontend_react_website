@@ -1,0 +1,256 @@
+{
+  "buses": [
+    {
+      "id": "1",
+      "operator": "VRCR Travels",
+      "busType": "AC Sleeper",
+      "departure": "21:00",
+      "arrival": "05:30",
+      "fare": 900,
+      "availableSeats": 20,
+      "features": [
+        "WiFi",
+        "Charging Point",
+        "Water Bottle",
+        "Blanket"
+      ],
+      "image": "/images/vrcr.jpeg"
+    },
+    {
+      "id": "2",
+      "operator": "S.L. Travels",
+      "busType": "Non-AC Seater",
+      "departure": "22:15",
+      "arrival": "06:00",
+      "fare": 750,
+      "availableSeats": 15,
+      "features": [
+        "Reading Light",
+        "Emergency Exit"
+      ],
+      "image": "/images/img.jpg"
+    },
+    {
+      "id": "3",
+      "operator": "Orange Tours & Travels",
+      "busType": "Volvo Multi-Axle AC Sleeper",
+      "departure": "20:45",
+      "arrival": "05:00",
+      "fare": 1200,
+      "availableSeats": 8,
+      "features": [
+        "WiFi",
+        "Entertainment",
+        "Charging Point",
+        "GPS Tracking"
+      ],
+      "image": "/images/img.jpg"
+    },
+    {
+      "id": "4",
+      "operator": "Kaveri Travels",
+      "busType": "AC Seater Sleeper",
+      "departure": "23:00",
+      "arrival": "07:15",
+      "fare": 1000,
+      "availableSeats": 18,
+      "features": [
+        "Charging Point",
+        "Pillow",
+        "Blanket"
+      ],
+      "image": "/images/img.jpg"
+    },
+    {
+      "id": "5",
+      "operator": "Morning Star Travels",
+      "busType": "AC Sleeper",
+      "departure": "20:30",
+      "arrival": "04:45",
+      "fare": 950,
+      "availableSeats": 10,
+      "features": [
+        "Water Bottle",
+        "Charging Point",
+        "Blanket"
+      ],
+      "image": "/images/img.jpg"
+    },
+    {
+      "id": "6",
+      "operator": "Indigo Travels",
+      "busType": "Non-AC Seater",
+      "departure": "21:15",
+      "arrival": "06:10",
+      "fare": 700,
+      "availableSeats": 25,
+      "features": [
+        "Reading Light",
+        "Emergency Exit"
+      ],
+      "image": "/images/img.jpg"
+    },
+    {
+      "id": "7",
+      "operator": "KPN Travels",
+      "busType": "AC Volvo Sleeper",
+      "departure": "22:00",
+      "arrival": "06:15",
+      "fare": 1100,
+      "availableSeats": 12,
+      "features": [
+        "Charging Point",
+        "WiFi",
+        "Blanket"
+      ],
+      "image": "/images/img.jpg"
+    },
+    {
+      "id": "8",
+      "operator": "TSRTC",
+      "busType": "Super Luxury Non-AC",
+      "departure": "19:30",
+      "arrival": "04:15",
+      "fare": 600,
+      "availableSeats": 30,
+      "features": [
+        "Reading Light",
+        "Emergency Exit"
+      ],
+      "image": "/images/img.jpg"
+    },
+    {
+      "id": "9",
+      "operator": "JBT Travels",
+      "busType": "AC Sleeper",
+      "departure": "21:40",
+      "arrival": "05:50",
+      "fare": 950,
+      "availableSeats": 16,
+      "features": [
+        "Water Bottle",
+        "Charging Point"
+      ],
+      "image": "/images/img.jpg"
+    },
+    {
+      "id": "10",
+      "operator": "Kaleswari Travels",
+      "busType": "Volvo Multi-Axle AC",
+      "departure": "20:10",
+      "arrival": "04:30",
+      "fare": 1150,
+      "availableSeats": 9,
+      "features": [
+        "WiFi",
+        "Charging Point",
+        "Blanket"
+      ],
+      "image": "/images/img.jpg"
+    },
+    {
+      "id": "11",
+      "operator": "Rajesh Travels",
+      "busType": "AC Seater Sleeper",
+      "departure": "22:20",
+      "arrival": "06:40",
+      "fare": 980,
+      "availableSeats": 14,
+      "features": [
+        "Blanket",
+        "Pillow",
+        "Charging Point"
+      ],
+      "image": "/images/img.jpg"
+    },
+    {
+      "id": "12",
+      "operator": "Meghana Travels",
+      "busType": "AC Sleeper",
+      "departure": "23:30",
+      "arrival": "07:20",
+      "fare": 1000,
+      "availableSeats": 11,
+      "features": [
+        "Charging Point",
+        "Reading Light"
+      ],
+      "image": "/images/img.jpg"
+    },
+    {
+      "id": "13",
+      "operator": "APSRTC",
+      "busType": "Ultra Deluxe",
+      "departure": "18:45",
+      "arrival": "03:50",
+      "fare": 550,
+      "availableSeats": 40,
+      "features": [
+        "Emergency Exit",
+        "Reading Light"
+      ],
+      "image": "/images/img.jpg"
+    },
+    {
+      "id": "14",
+      "operator": "SRS Travels",
+      "busType": "Volvo AC Sleeper",
+      "departure": "20:50",
+      "arrival": "05:20",
+      "fare": 1250,
+      "availableSeats": 7,
+      "features": [
+        "WiFi",
+        "Charging Point",
+        "Blanket"
+      ],
+      "image": "/images/img.jpg"
+    },
+    {
+      "id": "15",
+      "operator": "Komitla Travels",
+      "busType": "AC Multi-Axle Sleeper",
+      "departure": "21:25",
+      "arrival": "06:00",
+      "fare": 1050,
+      "availableSeats": 13,
+      "features": [
+        "WiFi",
+        "Entertainment",
+        "Charging Point",
+        "Blanket"
+      ],
+      "image": "/images/img.jpg"
+    },
+    {
+      "id": "d687",
+      "name": "reddy",
+      "email": "endlurisekhar77@gmail.com",
+      "password": "fuhjhklklk"
+    },
+    {
+      "id": "e935",
+      "name": "reddy",
+      "email": "endlurisekhar77@gmail.com",
+      "password": "fuhjhklklk"
+    },
+    {
+      "id": "d634",
+      "name": "laddu",
+      "email": "reddysekhare45@gmail.com",
+      "password": "jhihjih"
+    },
+    {
+      "id": "afb2",
+      "name": "chinni",
+      "email": "chinni@gmail.com",
+      "password": "jbvjrbgh"
+    },
+    {
+      "id": "be8f",
+      "name": "chinni",
+      "email": "chinni@gmail.com",
+      "password": "jbvjrbgh"
+    }
+  ]
+}

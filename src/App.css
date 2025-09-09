@@ -1,0 +1,82 @@
+.card h5{
+  color: greenyellow;
+}
+.parent{
+  margin-left: 100px;
+}
+.aits-one h2{
+  color: rgb(47, 255, 127);
+}
+.parent img{
+  width: 100%;
+}
+.parent-main h2{
+  border:1px solid white;
+  text-align: center;
+  color: blueviolet;
+}
+.parent-sub{
+  background-color:rgb(36, 34, 34);
+  color: rgb(47, 255, 127);
+}
+.parent-sub p{
+  color: white;
+}
+.aits img{
+  width: 100%;
+}
+.aits{
+  padding-top: 50px;
+}
+.Department{
+  padding-left: 40px;
+  padding-bottom: 20px;
+  padding-top: 20px;
+  background-color:rgb(36, 34, 34);
+  color: white;
+}
+.Department h2{
+ color: rgb(47, 255, 127);
+}
+.Department h3{
+  color: blueviolet;
+}
+.aits-hyd img{
+    width: 100%;
+    background-color: grey;
+}
+.aits-hyd{
+  background-color: rgb(231, 228, 224);
+  text-align: center;
+  padding: 20px;
+}
+.aits-hyd p{
+  color: darkslateblue;
+}
+.footer{
+  background-color:rgb(30, 28, 28);
+  padding: 20px;
+  color: white;
+  text-align: center;
+}
+.footer-main{
+  background-color: black;
+  padding: 50px;
+}
+.contact{
+  text-align: center;
+
+}
+.fa-solid {
+  height: 36px;
+  width: 36px;
+  line-height: 36px;
+  border-radius: 1px soild;
+  color: white;            
+  background-color:rgb(236, 228, 214);        
+}
+.index{
+  background-image: url('assets/images/aitsimg.webp');
+}
+
+
